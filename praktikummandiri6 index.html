@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Praktikum Mandiri - Pengolah Nilai Mahasiswa</title>
+</head>
+<body>
+    <h2>Praktikum Mandiri: Pengolah Nilai Mahasiswa</h2>
+    <p>Buka <strong>Console (F12)</strong> untuk melihat hasil pengolahan nilai.</p>
+
+    <script>
+        // 1. Deklarasi variabel data & nilai mahasiswa (minimal 3 variabel nilai)
+        const namaMahasiswa = "Sabrina Nova Azahra"; // Silakan ganti dengan namamu sendiri
+        const nilaiTugas = 80;
+        const nilaiUTS = 70;
+        const nilaiUAS = 90;
+
+        // 2. Perhitungan nilai akhir (Tugas 30% + UTS 30% + UAS 40%)
+        const nilaiAkhir = (nilaiTugas * 0.30) + (nilaiUTS * 0.30) + (nilaiUAS * 0.40);
+
+        // 3. Percabangan penentuan status kelulusan
+        let statusKelulusan;
+        if (nilaiAkhir >= 60) {
+            statusKelulusan = "LULUS";
+        } else {
+            statusKelulusan = "TIDAK LULUS";
+        }
+
+        // 4. Output wajib melalui console.log()
+        console.log("=== HASIL PENGOLAHAN NILAI MAHASISWA ===");
+        console.log("Nama Mahasiswa   :", namaMahasiswa);
+        console.log("Nilai Akhir      :", nilaiAkhir);
+        console.log("Status Kelulusan :", statusKelulusan);
+    </script>
+</body>
+</html>
